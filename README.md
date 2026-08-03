@@ -19,8 +19,3 @@ pnnx isnet-general-1024.onnx inputshape=[1,3,1024,1024]
 
 pnnx stores the weights as fp16, ~88 MB. Input blob `in0` (RGB, 1/255, mean baked in,
 1024x1024), output blob `out0` (one probability plane).
-
-Chosen over SkyTNT's anime-seg after a measured sweep: anime-seg answers nothing on
-multi-sprite sheets, where this one clears every sprite on a 36-sprite sheet.
-
-Nothing in this folder is committed — the addon downloads it, exactly as it does DeepBump.
